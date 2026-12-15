@@ -14,16 +14,16 @@ Pod::Spec.new do |s|
     This framework lets your app avoid handling credit card data by connecting to a supported IDTech credit card reader and sending the card data to Clearent for processing.
     DESC
 
-    s.homepage         = 'http://api.clearent.com/swagger.html#!/Quest_API_Integration/Mobile_Transactions_using_SDKs'
+    s.homepage         = 'https://github.com/clearent/ClearentIdtechIOSFrameworkPod'
     s.license          = { :type => 'APACHE', :file => 'LICENSE' }
     s.author           = { 'davidHigginbotham' => 'david.higginbotham@xplortechnologies.com' }
     s.source           = { :git => 'https://github.com/clearent/ClearentIdtechIOSFrameworkPod.git',
                            :tag => s.version.to_s
                          }
 
-    s.platform         = :ios, "13.0"
+    s.platform         = :ios, "15.6"
     
-    s.swift_version    = '6.0'
+    s.swift_version    = '6.4'
     
     s.preserve_paths = 'ClearentIdtechIOSFrameworkPod/IDTech.xcframework'
     
@@ -38,7 +38,7 @@ Pod::Spec.new do |s|
     
     s.requires_arc = true
     
-    s.dependency "CocoaLumberjack", "~> 3.8"
+    s.dependency "CocoaLumberjack", "~> 3.10"
 
     s.pod_target_xcconfig = {
         'DEFINES_MODULE' => 'YES',
