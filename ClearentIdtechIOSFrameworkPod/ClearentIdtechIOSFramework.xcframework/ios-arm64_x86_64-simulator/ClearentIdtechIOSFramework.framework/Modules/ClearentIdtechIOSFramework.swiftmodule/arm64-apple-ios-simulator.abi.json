@@ -10952,7 +10952,10 @@
         "name": "CocoaLumberjack",
         "printedName": "CocoaLumberjack",
         "declKind": "Import",
-        "moduleName": "ClearentIdtechIOSFramework"
+        "moduleName": "ClearentIdtechIOSFramework",
+        "declAttributes": [
+          "AccessControl"
+        ]
       },
       {
         "kind": "Import",
@@ -11928,13 +11931,6 @@
         "declAttributes": [
           "RawDocComment"
         ]
-      },
-      {
-        "kind": "Import",
-        "name": "CocoaLumberjack",
-        "printedName": "CocoaLumberjack",
-        "declKind": "Import",
-        "moduleName": "ClearentIdtechIOSFramework"
       },
       {
         "kind": "Import",
@@ -21465,6 +21461,90 @@
               "ObjC"
             ],
             "fixedbinaryorder": 10
+          },
+          {
+            "kind": "Var",
+            "name": "osVersionNotSupported",
+            "printedName": "osVersionNotSupported",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(ClearentIdtechIOSFramework.ClearentErrorType.Type) -> ClearentIdtechIOSFramework.ClearentErrorType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ClearentErrorType",
+                    "printedName": "ClearentIdtechIOSFramework.ClearentErrorType",
+                    "usr": "c:@M@ClearentIdtechIOSFramework@E@ClearentErrorType"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ClearentIdtechIOSFramework.ClearentErrorType.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ClearentErrorType",
+                        "printedName": "ClearentIdtechIOSFramework.ClearentErrorType",
+                        "usr": "c:@M@ClearentIdtechIOSFramework@E@ClearentErrorType"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "c:@M@ClearentIdtechIOSFramework@E@ClearentErrorType@ClearentErrorTypeOsVersionNotSupported",
+            "mangledName": "$s26ClearentIdtechIOSFramework0A9ErrorTypeO21osVersionNotSupportedyA2CmF",
+            "moduleName": "ClearentIdtechIOSFramework",
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "fixedbinaryorder": 11
+          },
+          {
+            "kind": "Var",
+            "name": "prepareFailed",
+            "printedName": "prepareFailed",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(ClearentIdtechIOSFramework.ClearentErrorType.Type) -> ClearentIdtechIOSFramework.ClearentErrorType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ClearentErrorType",
+                    "printedName": "ClearentIdtechIOSFramework.ClearentErrorType",
+                    "usr": "c:@M@ClearentIdtechIOSFramework@E@ClearentErrorType"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ClearentIdtechIOSFramework.ClearentErrorType.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ClearentErrorType",
+                        "printedName": "ClearentIdtechIOSFramework.ClearentErrorType",
+                        "usr": "c:@M@ClearentIdtechIOSFramework@E@ClearentErrorType"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "c:@M@ClearentIdtechIOSFramework@E@ClearentErrorType@ClearentErrorTypePrepareFailed",
+            "mangledName": "$s26ClearentIdtechIOSFramework0A9ErrorTypeO13prepareFailedyA2CmF",
+            "moduleName": "ClearentIdtechIOSFramework",
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "fixedbinaryorder": 12
           },
           {
             "kind": "Var",
@@ -34521,6 +34601,13 @@
           },
           {
             "kind": "Conformance",
+            "name": "CVAttachmentValueRepresentable",
+            "printedName": "CVAttachmentValueRepresentable",
+            "usr": "s:9CoreVideo30CVAttachmentValueRepresentableP",
+            "mangledName": "$s9CoreVideo30CVAttachmentValueRepresentableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "BidirectionalCollection",
             "printedName": "BidirectionalCollection",
             "children": [
@@ -35549,7 +35636,6 @@
           "ObjC",
           "SynthesizedProtocol",
           "NonSendable",
-          "Sendable",
           "Dynamic"
         ],
         "superclassUsr": "c:objc(cs)NSObject",
@@ -35736,14 +35822,14 @@
     {
       "filePath": "\/Users\/Manoj\/Projects\/iOS\/clearent-Idtech-framework-ios\/ClearentIdtechIOSFramework\/ClearentUI\/ClearentUIManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 14996,
+      "offset": 14368,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/Manoj\/Projects\/iOS\/clearent-Idtech-framework-ios\/ClearentIdtechIOSFramework\/ClearentUI\/ClearentUIManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 18574,
+      "offset": 17799,
       "length": 5,
       "value": "false"
     },
@@ -36870,28 +36956,28 @@
     {
       "filePath": "\/Users\/Manoj\/Projects\/iOS\/clearent-Idtech-framework-ios\/ClearentIdtechIOSFramework\/TapToPay\/ViewModel\/TapToPayViewModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 15270,
+      "offset": 15421,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/Manoj\/Projects\/iOS\/clearent-Idtech-framework-ios\/ClearentIdtechIOSFramework\/TapToPay\/ViewModel\/TapToPayViewModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 21386,
+      "offset": 21537,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/Manoj\/Projects\/iOS\/clearent-Idtech-framework-ios\/ClearentIdtechIOSFramework\/TapToPay\/ViewModel\/TapToPayViewModel.swift",
       "kind": "StringLiteral",
-      "offset": 30924,
+      "offset": 31075,
       "length": 18,
       "value": "\"readerIdentifier\""
     },
     {
       "filePath": "\/Users\/Manoj\/Projects\/iOS\/clearent-Idtech-framework-ios\/ClearentIdtechIOSFramework\/TapToPay\/ViewModel\/TapToPayViewModel.swift",
       "kind": "StringLiteral",
-      "offset": 31191,
+      "offset": 31342,
       "length": 23,
       "value": "\"transactionIdentifier\""
     },
@@ -36933,56 +37019,56 @@
     {
       "filePath": "\/Users\/Manoj\/Projects\/iOS\/clearent-Idtech-framework-ios\/ClearentIdtechIOSFramework\/ClearentWrapper\/Wrapper\/ClearentWrapper.swift",
       "kind": "Array",
-      "offset": 488,
+      "offset": 465,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/Manoj\/Projects\/iOS\/clearent-Idtech-framework-ios\/ClearentIdtechIOSFramework\/ClearentWrapper\/Wrapper\/ClearentWrapper.swift",
       "kind": "BooleanLiteral",
-      "offset": 1258,
+      "offset": 1235,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/Manoj\/Projects\/iOS\/clearent-Idtech-framework-ios\/ClearentIdtechIOSFramework\/ClearentWrapper\/Wrapper\/ClearentWrapper.swift",
       "kind": "BooleanLiteral",
-      "offset": 2548,
+      "offset": 2525,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/Manoj\/Projects\/iOS\/clearent-Idtech-framework-ios\/ClearentIdtechIOSFramework\/ClearentWrapper\/Wrapper\/ClearentWrapper.swift",
       "kind": "BooleanLiteral",
-      "offset": 2582,
+      "offset": 2559,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/Manoj\/Projects\/iOS\/clearent-Idtech-framework-ios\/ClearentIdtechIOSFramework\/ClearentWrapper\/Wrapper\/ClearentWrapper.swift",
       "kind": "BooleanLiteral",
-      "offset": 2871,
+      "offset": 2848,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/Manoj\/Projects\/iOS\/clearent-Idtech-framework-ios\/ClearentIdtechIOSFramework\/ClearentWrapper\/Wrapper\/ClearentWrapper.swift",
       "kind": "StringLiteral",
-      "offset": 3173,
+      "offset": 3150,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/Manoj\/Projects\/iOS\/clearent-Idtech-framework-ios\/ClearentIdtechIOSFramework\/ClearentWrapper\/Wrapper\/ClearentWrapper.swift",
       "kind": "IntegerLiteral",
-      "offset": 3504,
+      "offset": 3481,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/Manoj\/Projects\/iOS\/clearent-Idtech-framework-ios\/ClearentIdtechIOSFramework\/ClearentWrapper\/Wrapper\/ClearentWrapper.swift",
       "kind": "IntegerLiteral",
-      "offset": 3527,
+      "offset": 3504,
       "length": 1,
       "value": "1"
     },
@@ -40163,6 +40249,20 @@
       "offset": 2014,
       "length": 4,
       "value": "10"
+    },
+    {
+      "filePath": "\/Users\/Manoj\/Projects\/iOS\/clearent-Idtech-framework-ios\/ClearentIdtechIOSFramework\/ClearentWrapper\/Wrapper\/ClearentErrors.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2207,
+      "length": 2,
+      "value": "11"
+    },
+    {
+      "filePath": "\/Users\/Manoj\/Projects\/iOS\/clearent-Idtech-framework-ios\/ClearentIdtechIOSFramework\/ClearentWrapper\/Wrapper\/ClearentErrors.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2439,
+      "length": 2,
+      "value": "12"
     },
     {
       "filePath": "\/Users\/Manoj\/Projects\/iOS\/clearent-Idtech-framework-ios\/ClearentIdtechIOSFramework\/ClearentUI\/ClearentUIManagerConfiguration.swift",
