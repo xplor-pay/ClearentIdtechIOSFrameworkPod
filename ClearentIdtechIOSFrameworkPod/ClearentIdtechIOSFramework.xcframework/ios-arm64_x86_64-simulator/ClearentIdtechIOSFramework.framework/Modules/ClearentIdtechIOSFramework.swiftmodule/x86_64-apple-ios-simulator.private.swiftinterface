@@ -117,7 +117,7 @@ public enum FlowInputType {
   @available(iOS 15.4, *)
   @_Concurrency::MainActor final public func invalidateTapToPaySession()
   @available(iOS 15.4, *)
-  @_Concurrency::MainActor final public func tapToPayViewController(paymentInfo: ClearentIdtechIOSFramework::PaymentInfo?, completion: ((ClearentIdtechIOSFramework::ClearentError?) -> Swift::Void)? = nil) -> UIKit::UINavigationController
+  @_Concurrency::MainActor final public func tapToPayViewController(paymentInfo: ClearentIdtechIOSFramework::PaymentInfo?, completion: ((ClearentIdtechIOSFramework::TapToPaySaleResult?, ClearentIdtechIOSFramework::ClearentError?) -> Swift::Void)? = nil) -> UIKit::UINavigationController
   @available(iOS 15.4, *)
   @_Concurrency::MainActor final public func showTapToPaySplash(fromViewController: UIKit::UIViewController)
   @objc @_Concurrency::MainActor final public func allUnprocessedOfflineTransactionsCount() -> Swift::Int
@@ -217,55 +217,6 @@ public enum UserAction : Swift::String, Swift::CaseIterable {
 }
 @objc @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @_Concurrency::MainActor @preconcurrency public class OfflinePromptViewController : ClearentIdtechIOSFramework::ClearentBaseViewController {
   @_Concurrency::MainActor @preconcurrency @objc override dynamic public func viewDidLoad()
-  @objc deinit
-}
-@available(iOS 15.4, *)
-@_Concurrency::MainActor @preconcurrency public struct TapToPayErrorView : SwiftUICore::View {
-  @_Concurrency::MainActor @preconcurrency public init(tapToPayVM: ClearentIdtechIOSFramework::TapToPayViewModel)
-  @_Concurrency::MainActor @preconcurrency public var body: some SwiftUICore::View {
-    get
-  }
-  @available(iOS 15.4, *)
-  public typealias Body = @_opaqueReturnTypeOf("$s26ClearentIdtechIOSFramework17TapToPayErrorViewV4bodyQrvp", 0) __
-}
-@available(iOS 15.4, *)
-@_Concurrency::MainActor @preconcurrency public struct TapToPayLandingPageView : SwiftUICore::View {
-  @_Concurrency::MainActor @preconcurrency public var body: some SwiftUICore::View {
-    get
-  }
-  @available(iOS 15.4, *)
-  public typealias Body = @_opaqueReturnTypeOf("$s26ClearentIdtechIOSFramework23TapToPayLandingPageViewV4bodyQrvp", 0) __
-}
-@available(iOS 15.4, *)
-@_Concurrency::MainActor @preconcurrency public struct TapToPayLoadingView : SwiftUICore::View {
-  @_Concurrency::MainActor @preconcurrency public var body: some SwiftUICore::View {
-    get
-  }
-  @available(iOS 15.4, *)
-  public typealias Body = @_opaqueReturnTypeOf("$s26ClearentIdtechIOSFramework19TapToPayLoadingViewV4bodyQrvp", 0) __
-}
-@available(iOS 15.4, *)
-@_Concurrency::MainActor @preconcurrency public struct TapToPayRootView : SwiftUICore::View {
-  @_Concurrency::MainActor @preconcurrency public init(paymentInfo: ClearentIdtechIOSFramework::PaymentInfo?, onDismiss: ((ClearentIdtechIOSFramework::ClearentError?) -> Swift::Void)? = nil)
-  @_Concurrency::MainActor @preconcurrency public var body: some SwiftUICore::View {
-    get
-  }
-  @available(iOS 15.4, *)
-  public typealias Body = @_opaqueReturnTypeOf("$s26ClearentIdtechIOSFramework16TapToPayRootViewV4bodyQrvp", 0) __
-}
-@available(iOS 15.4, *)
-@_Concurrency::MainActor @preconcurrency public struct TapToPaySuccessView : SwiftUICore::View {
-  @_Concurrency::MainActor @preconcurrency public init(tapToPayVM: ClearentIdtechIOSFramework::TapToPayViewModel)
-  @_Concurrency::MainActor @preconcurrency public var body: some SwiftUICore::View {
-    get
-  }
-  @available(iOS 15.4, *)
-  public typealias Body = @_opaqueReturnTypeOf("$s26ClearentIdtechIOSFramework19TapToPaySuccessViewV4bodyQrvp", 0) __
-}
-@_hasMissingDesignatedInitializers @available(iOS 15.4, *)
-@_Concurrency::MainActor public class TapToPayViewModel : Foundation::ObservableObject {
-  @available(iOS 15.4, *)
-  public typealias ObjectWillChangePublisher = Combine::ObservableObjectPublisher
   @objc deinit
 }
 @objc @_inheritsConvenienceInitializers @_Concurrency::MainActor @preconcurrency public class ClearentIconAndLabel : ClearentIdtechIOSFramework::ClearentMarginableView {
@@ -799,6 +750,62 @@ public enum ButtonStyleType {
   @_Concurrency::MainActor @preconcurrency @objc override dynamic public init(frame: CoreFoundation::CGRect)
   @objc deinit
 }
+public struct TapToPaySaleResult : Swift::Sendable, Swift::Equatable {
+  public let id: Swift::String?
+  public let result: Swift::String?
+  public let authorizationCode: Swift::String?
+  public let message: Swift::String?
+  public static func == (a: ClearentIdtechIOSFramework::TapToPaySaleResult, b: ClearentIdtechIOSFramework::TapToPaySaleResult) -> Swift::Bool
+}
+@available(iOS 15.4, *)
+@_Concurrency::MainActor @preconcurrency public struct TapToPayErrorView : SwiftUICore::View {
+  @_Concurrency::MainActor @preconcurrency public init(tapToPayVM: ClearentIdtechIOSFramework::TapToPayViewModel)
+  @_Concurrency::MainActor @preconcurrency public var body: some SwiftUICore::View {
+    get
+  }
+  @available(iOS 15.4, *)
+  public typealias Body = @_opaqueReturnTypeOf("$s26ClearentIdtechIOSFramework17TapToPayErrorViewV4bodyQrvp", 0) __
+}
+@available(iOS 15.4, *)
+@_Concurrency::MainActor @preconcurrency public struct TapToPayLandingPageView : SwiftUICore::View {
+  @_Concurrency::MainActor @preconcurrency public var body: some SwiftUICore::View {
+    get
+  }
+  @available(iOS 15.4, *)
+  public typealias Body = @_opaqueReturnTypeOf("$s26ClearentIdtechIOSFramework23TapToPayLandingPageViewV4bodyQrvp", 0) __
+}
+@available(iOS 15.4, *)
+@_Concurrency::MainActor @preconcurrency public struct TapToPayLoadingView : SwiftUICore::View {
+  @_Concurrency::MainActor @preconcurrency public var body: some SwiftUICore::View {
+    get
+  }
+  @available(iOS 15.4, *)
+  public typealias Body = @_opaqueReturnTypeOf("$s26ClearentIdtechIOSFramework19TapToPayLoadingViewV4bodyQrvp", 0) __
+}
+@available(iOS 15.4, *)
+@_Concurrency::MainActor @preconcurrency public struct TapToPayRootView : SwiftUICore::View {
+  @_Concurrency::MainActor @preconcurrency public init(paymentInfo: ClearentIdtechIOSFramework::PaymentInfo?, onDismiss: ((ClearentIdtechIOSFramework::TapToPaySaleResult?, ClearentIdtechIOSFramework::ClearentError?) -> Swift::Void)? = nil)
+  @_Concurrency::MainActor @preconcurrency public var body: some SwiftUICore::View {
+    get
+  }
+  @available(iOS 15.4, *)
+  public typealias Body = @_opaqueReturnTypeOf("$s26ClearentIdtechIOSFramework16TapToPayRootViewV4bodyQrvp", 0) __
+}
+@available(iOS 15.4, *)
+@_Concurrency::MainActor @preconcurrency public struct TapToPaySuccessView : SwiftUICore::View {
+  @_Concurrency::MainActor @preconcurrency public init(tapToPayVM: ClearentIdtechIOSFramework::TapToPayViewModel)
+  @_Concurrency::MainActor @preconcurrency public var body: some SwiftUICore::View {
+    get
+  }
+  @available(iOS 15.4, *)
+  public typealias Body = @_opaqueReturnTypeOf("$s26ClearentIdtechIOSFramework19TapToPaySuccessViewV4bodyQrvp", 0) __
+}
+@_hasMissingDesignatedInitializers @available(iOS 15.4, *)
+@_Concurrency::MainActor public class TapToPayViewModel : Foundation::ObservableObject {
+  @available(iOS 15.4, *)
+  public typealias ObjectWillChangePublisher = Combine::ObservableObjectPublisher
+  @objc deinit
+}
 @_Concurrency::MainActor public protocol ClearentMarginable {
   @_Concurrency::MainActor var viewType: UIKit::UIView.Type { get }
   @_Concurrency::MainActor var margins: [ClearentIdtechIOSFramework::BottomMargin] { get }
@@ -924,18 +931,6 @@ extension ClearentIdtechIOSFramework::UserAction : Swift::RawRepresentable {}
 extension ClearentIdtechIOSFramework::OfflineModeState : Swift::Equatable {}
 extension ClearentIdtechIOSFramework::OfflineModeState : Swift::Hashable {}
 extension ClearentIdtechIOSFramework::OfflineModeState : Swift::RawRepresentable {}
-@available(iOS 15.4, *)
-extension ClearentIdtechIOSFramework::TapToPayErrorView : Swift::Sendable {}
-@available(iOS 15.4, *)
-extension ClearentIdtechIOSFramework::TapToPayLandingPageView : Swift::Sendable {}
-@available(iOS 15.4, *)
-extension ClearentIdtechIOSFramework::TapToPayLoadingView : Swift::Sendable {}
-@available(iOS 15.4, *)
-extension ClearentIdtechIOSFramework::TapToPayRootView : Swift::Sendable {}
-@available(iOS 15.4, *)
-extension ClearentIdtechIOSFramework::TapToPaySuccessView : Swift::Sendable {}
-@available(iOS 15.4, *)
-extension ClearentIdtechIOSFramework::TapToPayViewModel : Swift::Sendable {}
 extension ClearentIdtechIOSFramework::ClearentWrapper : Swift::Sendable {}
 extension ClearentIdtechIOSFramework::ClearentWrapper.ClearentIdtechIOSFramework::RemoteLogLevel : Swift::Equatable {}
 extension ClearentIdtechIOSFramework::ClearentWrapper.ClearentIdtechIOSFramework::RemoteLogLevel : Swift::Hashable {}
@@ -952,4 +947,16 @@ extension ClearentIdtechIOSFramework::TransactionStoreStatus : Swift::Hashable {
 extension ClearentIdtechIOSFramework::TransactionStoreStatus : Swift::RawRepresentable {}
 extension ClearentIdtechIOSFramework::ButtonStyleType : Swift::Equatable {}
 extension ClearentIdtechIOSFramework::ButtonStyleType : Swift::Hashable {}
+@available(iOS 15.4, *)
+extension ClearentIdtechIOSFramework::TapToPayErrorView : Swift::Sendable {}
+@available(iOS 15.4, *)
+extension ClearentIdtechIOSFramework::TapToPayLandingPageView : Swift::Sendable {}
+@available(iOS 15.4, *)
+extension ClearentIdtechIOSFramework::TapToPayLoadingView : Swift::Sendable {}
+@available(iOS 15.4, *)
+extension ClearentIdtechIOSFramework::TapToPayRootView : Swift::Sendable {}
+@available(iOS 15.4, *)
+extension ClearentIdtechIOSFramework::TapToPaySuccessView : Swift::Sendable {}
+@available(iOS 15.4, *)
+extension ClearentIdtechIOSFramework::TapToPayViewModel : Swift::Sendable {}
 extension ClearentIdtechIOSFramework::ClearentWrapperConfiguration : Swift::Sendable {}

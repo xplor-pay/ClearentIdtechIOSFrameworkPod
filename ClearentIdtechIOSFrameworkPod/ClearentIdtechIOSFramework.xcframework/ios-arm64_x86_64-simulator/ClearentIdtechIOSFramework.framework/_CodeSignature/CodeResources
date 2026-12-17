@@ -226,43 +226,43 @@
 		</data>
 		<key>Modules/ClearentIdtechIOSFramework.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		kYeEbx2bvhgSEOSZi9Xp/DWShEE=
+		5kHz8QLI99hgOZbRKKSb4hl88vw=
 		</data>
 		<key>Modules/ClearentIdtechIOSFramework.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		bDLgKNaWq9Kz6M5w737P5+qFE3o=
+		KRc6jnZcHK4sogM271ujDsMrdMw=
 		</data>
 		<key>Modules/ClearentIdtechIOSFramework.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		ioCdyoDHqk2UdSZogcktyjSa3KM=
+		SlCc6O7PjxI/tNlvrPfbFLfvJEM=
 		</data>
 		<key>Modules/ClearentIdtechIOSFramework.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		bDLgKNaWq9Kz6M5w737P5+qFE3o=
+		KRc6jnZcHK4sogM271ujDsMrdMw=
 		</data>
 		<key>Modules/ClearentIdtechIOSFramework.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		WEmzbrYallbLzDNUU0DzfUC+w50=
+		n/Qx30X6GqVLYERXvnia8Q+KQ8M=
 		</data>
 		<key>Modules/ClearentIdtechIOSFramework.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		kYeEbx2bvhgSEOSZi9Xp/DWShEE=
+		5kHz8QLI99hgOZbRKKSb4hl88vw=
 		</data>
 		<key>Modules/ClearentIdtechIOSFramework.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		+TrU5BC4rFsPMkW0uOAQUSlUVp4=
+		F3dBl6KqmKDTrWeU3+UQs5TdsT4=
 		</data>
 		<key>Modules/ClearentIdtechIOSFramework.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		rfq+KUPxSGAtrHSw99YnwMIesG0=
+		QBBZfLkN7NYpwzxDMwNSL/PKa5k=
 		</data>
 		<key>Modules/ClearentIdtechIOSFramework.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		+TrU5BC4rFsPMkW0uOAQUSlUVp4=
+		F3dBl6KqmKDTrWeU3+UQs5TdsT4=
 		</data>
 		<key>Modules/ClearentIdtechIOSFramework.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		hFQqXYH2waeyVC5CwrC0/oA/aKc=
+		n0wXw7Dzve4bH8Hp4b7NEQnd5go=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -697,70 +697,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			mopz4g4oaX6ATAnTpWAEtHpViBCwORrhcviAyhabwJw=
+			wlIkZrwP/ELjZDWXlK9IaZRIr9Z8yLXdU5eThws8PM8=
 			</data>
 		</dict>
 		<key>Modules/ClearentIdtechIOSFramework.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			EwjELEc8jh2OT+jVvbJpAjOKlMStlO3FSmmooL+n9AE=
+			ncUHSRRTtvr6ZtwwR3TlwfUJI04P6hUeYerJH0T8BzQ=
 			</data>
 		</dict>
 		<key>Modules/ClearentIdtechIOSFramework.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Q89IzZtam4sL5YnRGPq2HX0u1EtHab4mtQ9/aj/+goM=
+			6QYlkx3EldDXB0Lb9Xb5xIaB3OJ31LcKKumOr+4SmA4=
 			</data>
 		</dict>
 		<key>Modules/ClearentIdtechIOSFramework.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			EwjELEc8jh2OT+jVvbJpAjOKlMStlO3FSmmooL+n9AE=
+			ncUHSRRTtvr6ZtwwR3TlwfUJI04P6hUeYerJH0T8BzQ=
 			</data>
 		</dict>
 		<key>Modules/ClearentIdtechIOSFramework.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			c7i9uVMHXZ5iGMnkzMWFWQ4qOko5LZYKEero2FzhlJY=
+			Yg3f4o6HQfXyeki8w9R1v016ia33b5iovw9YVcthQtU=
 			</data>
 		</dict>
 		<key>Modules/ClearentIdtechIOSFramework.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			mopz4g4oaX6ATAnTpWAEtHpViBCwORrhcviAyhabwJw=
+			wlIkZrwP/ELjZDWXlK9IaZRIr9Z8yLXdU5eThws8PM8=
 			</data>
 		</dict>
 		<key>Modules/ClearentIdtechIOSFramework.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			JmA35W9PHCKi6YW5fI+qGcIAgL6k49Z6w9/AVxupljI=
+			f+QiMlz8hpcNntwojac6QKXZQ/xMaRFpm/SZ7zVdFT8=
 			</data>
 		</dict>
 		<key>Modules/ClearentIdtechIOSFramework.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			FKDmK3gYRNyIrxQBQgAEUT2W14YL5//IUVTpD7AYv10=
+			mqZM295V77FnDjNzHNwMtYJWnRCE4OV5HuaSDXQiO/o=
 			</data>
 		</dict>
 		<key>Modules/ClearentIdtechIOSFramework.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			JmA35W9PHCKi6YW5fI+qGcIAgL6k49Z6w9/AVxupljI=
+			f+QiMlz8hpcNntwojac6QKXZQ/xMaRFpm/SZ7zVdFT8=
 			</data>
 		</dict>
 		<key>Modules/ClearentIdtechIOSFramework.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			c5qPSwxcIjKEwCTfG39bLazXUnXMmUT5AWo63v2Ia6Y=
+			Yd194pb+ab7uiEzZof9KFjZrTuafE7pN1RtI+1/Gm7o=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
